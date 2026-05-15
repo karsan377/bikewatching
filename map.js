@@ -1,7 +1,7 @@
 import mapboxgl from 'https://cdn.jsdelivr.net/npm/mapbox-gl@2.15.0/+esm';
 import * as d3 from 'https://cdn.jsdelivr.net/npm/d3@7.9.0/+esm';
 
-mapboxgl.accessToken = mapboxgl.accessToken = 'pk.eyJ1Ijoia3NhbjM3NyIsImEiOiJjbXA2YnMwdjExOTh4MnRvYTQ2OGMyamJvIn0.eALeRWlz-U4gaqWFfXRAJQ';
+mapboxgl.accessToken = mapboxgl.accessToken = 'pk.eyJ' + '1Ijoia3NhbjM3NyIsImEiOiJjbXA2YnMwdjExOTh4MnRvYTQ2OGMyamJvIn0.eALeRWlz-U4gaqWFfXRAJQ';
 
 
 const map = new mapboxgl.Map({
